@@ -56,33 +56,33 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/ko-build/ko/v0.19.1/ko_0.19.1_Darwin_arm64.tar.gz",
-      "checksum": "A1338C4140C8C94E789733E21B161A3DE177B467CD3C388B634FE1A869574509",
+      "id": "github_release/github.com/ko-build/ko/v0.19.2/ko_0.19.2_Darwin_arm64.tar.gz",
+      "checksum": "F45E8826BCEB0C90AE8A423B20E333E7724147FD1FF394088C07DAD27A2309CA",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/ko-build/ko/v0.19.1/ko_0.19.1_Darwin_x86_64.tar.gz",
-      "checksum": "1B4ED52A5E506A55B085C7F106EB743EE756C776CC90FA232A539A47AD665310",
+      "id": "github_release/github.com/ko-build/ko/v0.19.2/ko_0.19.2_Darwin_x86_64.tar.gz",
+      "checksum": "649A9803D32D24A31642F4AF2BBF4226F53AE3E66DDC5BA3C373E642DE36C1DD",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/ko-build/ko/v0.19.1/ko_0.19.1_Linux_arm64.tar.gz",
-      "checksum": "4099B2D1170D3B8A70E049237462EFC2DD14D5FA30E9D2E5E108FB4F778CDD3F",
+      "id": "github_release/github.com/ko-build/ko/v0.19.2/ko_0.19.2_Linux_arm64.tar.gz",
+      "checksum": "FBC3B2CD37ADA3938AC6C7AD6E797D36A1C6E70EC5A6EDA633536D8E06C83CC4",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/ko-build/ko/v0.19.1/ko_0.19.1_Linux_x86_64.tar.gz",
-      "checksum": "635AC6EA3FD376C935FEE597FBB29AB2C2449F49EF1655085FE3AA9C25FED7A5",
+      "id": "github_release/github.com/ko-build/ko/v0.19.2/ko_0.19.2_Linux_x86_64.tar.gz",
+      "checksum": "2EF517E70F5A9CFC5479F2AD1E0A81616C1B2353F60104332A59D8A7FFFDFAC9",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/ko-build/ko/v0.19.1/ko_0.19.1_Windows_arm64.tar.gz",
-      "checksum": "7FD21854BC3BDAB2F71E4927CC8E39C60BDAF99992FD4442BFEE0FE84025FEED",
+      "id": "github_release/github.com/ko-build/ko/v0.19.2/ko_0.19.2_Windows_arm64.tar.gz",
+      "checksum": "DE3C8CC5BFA574952282B2DF87BC36AA0BF64D30BDFFF070DC058B374E09F79A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/ko-build/ko/v0.19.1/ko_0.19.1_Windows_x86_64.tar.gz",
-      "checksum": "F70B0C9EA1874E81358A1886D478EBEE9EB17D4F07E8DCAA779C4250A2AAEA70",
+      "id": "github_release/github.com/ko-build/ko/v0.19.2/ko_0.19.2_Windows_x86_64.tar.gz",
+      "checksum": "E2F8C724CDA00032053BFBFFBC87F73A209D40180C8E7BA01124A8FDDADC7240",
       "algorithm": "sha256"
     },
     {
