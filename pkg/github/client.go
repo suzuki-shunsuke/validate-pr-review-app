@@ -11,7 +11,7 @@ import (
 
 	"github.com/bradleyfalzon/ghinstallation/v2"
 	"github.com/golang-jwt/jwt/v4"
-	"github.com/google/go-github/v93/github"
+	"github.com/google/go-github/v94/github"
 	"github.com/shurcooL/githubv4"
 	"github.com/suzuki-shunsuke/go-retryablehttp"
 	v3 "github.com/suzuki-shunsuke/validate-pr-review-app/pkg/github/v3"
